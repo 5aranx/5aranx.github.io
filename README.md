@@ -8,9 +8,9 @@ Visit the portfolio · Jump to the editor
 
 The portfolio uses static HTML, CSS, and JavaScript. To preview the checked-in site, run these commands with Git and Python 3 installed.
 
-git clone https://github.com/5aranx/5aranx.github.io.git
+`git clone https://github.com/5aranx/5aranx.github.io.git
 cd 5aranx.github.io
-python3 serve.py
+python3 serve.py`
 
 Open the local homepage for the intro or the local editor to browse the portfolio directly.
 
@@ -20,12 +20,12 @@ Edit portfolio.config.json to change the bio, links, work history, projects, or 
 
 From the repository root, run the data generator with Node.js to apply the changes.
 
-node scripts/build-data.mjs
+`node scripts/build-data.mjs`
 
 To also refresh repositories, language statistics, and the contribution calendar, sign in to the GitHub CLI and run the generator with GitHub fetching enabled.
 
-gh auth login
-node scripts/build-data.mjs --fetch-github
+`gh auth login
+node scripts/build-data.mjs --fetch-github`
 
 Preview the result locally and commit the updated config and generated files together. GitHub Pages can serve the repository root directly.
 
